@@ -1,0 +1,38 @@
+# Python関連
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 仮想環境
+venv/
+env/
+ENV/
+
+# IDE関連
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS関連
+.DS_Store
+Thumbs.db
+
+# データファイル（動画や出力結果）
+app/data/
+*.mp4
+*.avi
+*.mov
+*.json
+
+# ログファイル
+*.log
+
+# Docker関連（必要に応じて）
+# docker-compose.override.yml
